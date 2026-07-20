@@ -1,0 +1,36 @@
+name: chat_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  cached_network_image: ^3.4.1
+  cloud_firestore: ^6.7.1
+  connectivity_plus: ^7.3.0
+  equatable: ^2.1.0
+  firebase_auth: ^6.5.6
+  firebase_core: ^4.12.1
+  firebase_messaging: ^16.4.3
+  firebase_storage: ^13.4.5
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  flutter_local_notifications: ^22.1.0
+  fpdart: ^1.2.0
+  get_it: ^9.2.1
+  google_sign_in: ^7.2.0
+  image_picker: ^1.2.3
+  intl: ^0.20.3
+  uuid: ^4.6.0
+
+dev_dependencies:
+  bloc_test: ^10.0.0
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.5
+  very_good_analysis: ^10.3.0
+flutter:
+  uses-material-design: true
