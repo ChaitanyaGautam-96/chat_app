@@ -11,3 +11,8 @@ linter:
     lines_longer_than_80_chars: false
     always_use_package_imports: false
     avoid_catches_without_on_clauses: false
+    # Repositories/services take public named params (`firestore:`,
+    # `chatRepository:`) but store them as private fields — using
+    # `this._field` would force callers to write `_field:`, leaking the
+    # private name into the public API.
+    prefer_initializing_formals: false
